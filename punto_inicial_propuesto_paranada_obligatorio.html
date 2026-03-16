@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Protocolo Accelerate - Sistematiza tu Adquisición</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ff6600",
+                        "background-light": "#ffffff",
+                        "background-dark": "#050505",
+                        "neutral-dark": "#0a0a0a",
+                        "neutral-light": "#f8f9fa",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                    animation: {
+                        'fade-in-up': 'fadeInUp 1s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        @keyframes subtle-wave {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .tech-mesh {
+            background-image: 
+                radial-gradient(circle at 2px 2px, rgba(255,102,0,0.05) 1px, transparent 0);
+            background-size: 32px 32px;
+        }
+        .fluid-bg {
+            background: linear-gradient(-45deg, #050505, #0a0a0a, #121212, #050505);
+            background-size: 400% 400%;
+            animation: subtle-wave 15s ease infinite;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover {
+            border-color: rgba(255, 102, 0, 0.4);
+            transform: translateY(-4px);
+            background: rgba(255, 255, 255, 0.04);
+        }
+        .zebra-section-white {
+            background-color: #ffffff;
+            color: #050505;
+        }
+        .zebra-section-black {
+            background-color: #050505;
+            color: #ffffff;
+        }
+        .btn-primary {
+            background-color: #ff6600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 20px rgba(255, 102, 0, 0.3);
+        }
+        .btn-primary:hover {
+            background-color: #e65c00;
+            transform: scale(1.02);
+            box-shadow: 0 6px 25px rgba(255, 102, 0, 0.4);
+        }
+        .stat-card {
+            background: #ffffff;
+            border: 1px solid #f0f0f0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+        }
+        .reveal-on-scroll {
+            opacity: 0;
+        }
+        .reveal-on-scroll.visible {
+            animation: fadeInUp 1s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="font-display antialiased selection:bg-primary/30">
+<!-- BLOQUE 1: Hero (Negro) -->
+<section class="relative min-h-screen flex items-center justify-center zebra-section-black overflow-hidden px-6 fluid-bg">
+<div class="absolute inset-0 tech-mesh opacity-40"></div>
+<div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-16 z-10 py-20">
+<div class="lg:w-1/2 text-left">
+<div class="inline-block px-4 py-1.5 mb-8 rounded-full border border-primary/30 bg-primary/10 text-primary text-xs font-bold tracking-[0.2em] uppercase">
+                    Metodología de Alto Nivel B2B
+                </div>
+<h1 class="text-5xl md:text-7xl font-black tracking-tighter mb-8 leading-[1.05]">
+                    Sistematizamos tu adquisición de clientes con <span class="text-primary italic">prospectos calificados</span>.
+                </h1>
+<p class="text-xl text-slate-400 max-w-xl mb-12 font-medium leading-relaxed">
+                    Optimiza tu embudo de ventas con una infraestructura diseñada para escalar tu facturación sin depender de la suerte.
+                </p>
+<div class="flex flex-col sm:flex-row gap-6">
+<button class="btn-primary text-white font-extrabold py-5 px-12 rounded-lg text-xl">
+                        Agendar Aquí
+                    </button>
+</div>
+</div>
+<div class="lg:w-1/2 reveal-on-scroll">
+<div class="relative">
+<div class="absolute -inset-4 bg-primary/20 blur-3xl rounded-full"></div>
+<img alt="Confident Tech Executive" class="relative rounded-2xl shadow-2xl grayscale hover:grayscale-0 transition-all duration-700 w-full object-cover aspect-[4/5] max-h-[600px]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaZoYv6XisD1MdGNO3Cd80IwxMdfRsqn7JAKmWu4Fnnwf3i6awRlrmIUnUbUkMKtH_ciED7CWWcQ2kPDMHw0eFhE6jleq7VYMpvU3buyUD8f-PQs30zhopHOjDw5UZkL8LWB6zpgVhtzKqyPGhUmmnX7SxQhvBUk73BAxZtRU9dxV2iw_WGwqv27RMNyjQgBKg5GA4dthxHMUDCSIJLGudoqncSTe2SSdG8-PqIH-bIP2U5jM4iF_tiqkTgTwA9t6W4bGpSlY9NTPZ"/>
+</div>
+</div>
+</div>
+<!-- Subtle Gradient Glows -->
+<div class="absolute top-1/4 -left-20 w-96 h-96 bg-primary/10 rounded-full blur-[120px]"></div>
+<div class="absolute bottom-1/4 -right-20 w-96 h-96 bg-primary/5 rounded-full blur-[120px]"></div>
+</section>
+<!-- BLOQUE 2: El Espejo (Blanco) -->
+<section class="zebra-section-white py-32 px-6 overflow-hidden">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col lg:flex-row items-center gap-20 mb-24">
+<div class="lg:w-1/2 order-2 lg:order-1 reveal-on-scroll">
+<img alt="Frustrated Business Owner" class="rounded-2xl shadow-xl w-full object-cover aspect-video" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfLxj65w4jEn23BuX4JIBszwgsOonrzkH-EW5mc4ENhS1bkjl46q5jt7uL8SF-6csunj8t_8KR6YKjU1q6hQl_P69ucJJxV-1Iup8a8RjMtbYY634QkfC54xVOWlKa2nkmiQNFTp9KXMVJPadmzyCrqurfe7qEy91_i-QcEaiqN9gtF_A3TO9ELHlByjTki5G_Wd7ur5Tu0CIsXe3ayJK43hpZd1rzI-oGhx5kY4OSWm49le97PPHLKX0rghnPlrYAzD0NgI6FyDml"/>
+</div>
+<div class="lg:w-1/2 order-1 lg:order-2">
+<p class="text-primary font-bold tracking-widest uppercase text-sm mb-4">El Espejo</p>
+<h2 class="text-4xl md:text-6xl font-black tracking-tight leading-none mb-6">
+                        Tu producto es excelente, pero tu adquisición es <span class="text-slate-400">improvisada.</span>
+</h2>
+<p class="text-slate-600 text-lg">Muchos negocios B2B tienen una oferta ganadora pero carecen de un motor de ventas predecible. La suerte no es una estrategia de crecimiento.</p>
+</div>
+</div>
+<div class="grid md:grid-cols-3 gap-10">
+<div class="group p-10 rounded-2xl bg-neutral-light border border-slate-200 transition-all hover:shadow-2xl hover:shadow-black/5">
+<div class="w-14 h-14 bg-primary text-white rounded-xl flex items-center justify-center mb-8 transform group-hover:rotate-12 transition-transform">
+<span class="material-symbols-outlined text-3xl">trending_down</span>
+</div>
+<h3 class="text-2xl font-bold mb-4">Tráfico sin Retorno</h3>
+<p class="text-slate-600 text-lg leading-relaxed">Inviertes en pauta pero los visitantes nunca se convierten en leads calificados para tu equipo comercial.</p>
+</div>
+<div class="group p-10 rounded-2xl bg-neutral-light border border-slate-200 transition-all hover:shadow-2xl hover:shadow-black/5">
+<div class="w-14 h-14 bg-primary text-white rounded-xl flex items-center justify-center mb-8 transform group-hover:rotate-12 transition-transform">
+<span class="material-symbols-outlined text-3xl">history</span>
+</div>
+<h3 class="text-2xl font-bold mb-4">Síndrome de Agencia</h3>
+<p class="text-slate-600 text-lg leading-relaxed">Ciclos de vida cortos y resultados que desaparecen tras 3 meses de gestión externa sin estrategia interna.</p>
+</div>
+<div class="group p-10 rounded-2xl bg-neutral-light border border-slate-200 transition-all hover:shadow-2xl hover:shadow-black/5">
+<div class="w-14 h-14 bg-primary text-white rounded-xl flex items-center justify-center mb-8 transform group-hover:rotate-12 transition-transform">
+<span class="material-symbols-outlined text-3xl">group_off</span>
+</div>
+<h3 class="text-2xl font-bold mb-4">Operación Saturada</h3>
+<p class="text-slate-600 text-lg leading-relaxed">Tu equipo está desbordado por procesos manuales e ineficientes que impiden el crecimiento real del negocio.</p>
+</div>
+</div>
+<div class="mt-20 flex justify-center">
+<button class="btn-primary text-white font-bold py-5 px-12 rounded-lg text-lg">
+                    Quiero sistematizar mi negocio hoy
+                </button>
+</div>
+</div>
+</section>
+<!-- BLOQUE 3: El Protocolo Accelerate (Negro) -->
+<section class="zebra-section-black py-32 px-6 relative overflow-hidden">
+<div class="absolute inset-0 tech-mesh opacity-20"></div>
+<div class="max-w-7xl mx-auto relative z-10">
+<div class="text-center mb-20">
+<p class="text-primary font-bold tracking-widest uppercase text-sm mb-4">La Solución</p>
+<h2 class="text-4xl md:text-6xl font-black tracking-tight">Protocolo Accelerate</h2>
+<p class="text-slate-400 mt-6 text-xl max-w-2xl mx-auto">Tu nuevo ecosistema de ventas automatizado de alta fidelidad.</p>
+</div>
+<!-- Dashboard Mockup Section -->
+<div class="mb-24 reveal-on-scroll">
+<div class="relative mx-auto max-w-5xl group">
+<div class="absolute -inset-1 bg-gradient-to-r from-primary/20 to-orange-500/20 blur-2xl rounded-[2rem] opacity-75 group-hover:opacity-100 transition duration-1000"></div>
+<div class="relative bg-neutral-900 rounded-[2rem] border border-white/10 p-4 shadow-2xl">
+<img alt="Accelerate System Dashboard" class="rounded-xl w-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFqzsgtkywBMKYNyEHsFSvbuAe_8l5BzFgeehE80VWJxKacSXY4inBh5LFX4rZ8FS9tApbdF_dO2z6rzTsHPHq-FNG0Ak8rinSr1ciAamR5zl9TpkhtE-r4mBgLK2Q3xWpPDhhGG0G8aMj5GMBQ9YhB7ma1Dj5Q7HTCN9Fj7SwSsrVT-s2uy5T_9UNMbpdBR0EYEszFpALJRPUfwY3387ERn_JJchfFRhuILPeZMnphKrv9p1aLc3qGaS-ZmcQWy171ISxNXsMeuMa"/>
+<div class="absolute -bottom-10 -right-10 w-64 hidden lg:block reveal-on-scroll" style="transition-delay: 200ms;">
+<img alt="Mobile CRM View" class="rounded-3xl border-4 border-neutral-800 shadow-2xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVyCNVCPKPPNLi7coXVcL8WA31wl0HhWdL7Vw2j4z-6l9Cd8iznihge4FT4I-6ulh9mMj7WpFKH5f-hoW-ySCZngkdNXLan1rtgxRYvrAReYegeZPRpExM3MNtbsQ58ktCYta-1z6PWYNZgQQw9IdPOT5WGBY-YpXtG2YxWQCHHIUC_yd1XZrpjsi5tN1RYQiM2Cx6_3anXE7qCVFB8-SZTyIl85lRN9TrABsmJAgBM93kfPxtPZ4maBIy_8Gq1Vyb0dXO8f5RxXYM"/>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="glass-card p-10 rounded-2xl">
+<span class="material-symbols-outlined text-primary text-4xl mb-6 block">target</span>
+<h3 class="text-xl font-extrabold mb-4">Tráfico de Precisión</h3>
+<p class="text-slate-400 leading-relaxed">Captación quirúrgica en los canales donde habitan tus tomadores de decisión.</p>
+</div>
+<div class="glass-card p-10 rounded-2xl relative overflow-hidden">
+<span class="material-symbols-outlined text-primary text-4xl mb-6 block">hub</span>
+<h3 class="text-xl font-extrabold mb-4">Infraestructura</h3>
+<p class="text-slate-400 leading-relaxed">Sistemas robustos que sostienen el crecimiento sin colapsar tu operación diaria.</p>
+</div>
+<div class="glass-card p-10 rounded-2xl">
+<span class="material-symbols-outlined text-primary text-4xl mb-6 block">filter_alt</span>
+<h3 class="text-xl font-extrabold mb-4">Filtro Inteligente</h3>
+<p class="text-slate-400 leading-relaxed">Cualificación automática para que tu equipo solo hable con quien tiene intención y capital.</p>
+</div>
+<div class="glass-card p-10 rounded-2xl">
+<span class="material-symbols-outlined text-primary text-4xl mb-6 block">handshake</span>
+<h3 class="text-xl font-extrabold mb-4">Acompañamiento</h3>
+<p class="text-slate-400 leading-relaxed">Consultoría continua y optimización basada en datos reales de tu sector.</p>
+</div>
+</div>
+<div class="mt-20 flex justify-center">
+<button class="btn-primary text-white font-bold py-5 px-12 rounded-lg text-lg">
+                    Instalar este sistema en mi negocio
+                </button>
+</div>
+</div>
+</section>
+<!-- BLOQUE 4: Prueba Social (Blanco) -->
+<section class="zebra-section-white py-32 px-6">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-20">
+<h2 class="text-4xl md:text-6xl font-black tracking-tight mb-4">
+                    Resultados <span class="text-primary underline decoration-primary/20 underline-offset-8">Auditados</span>
+</h2>
+<p class="text-slate-500 text-xl font-medium">Casi $1 Millón de dólares facturados por nuestros clientes actuales.</p>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Client Card 1 -->
+<div class="stat-card p-8 rounded-2xl flex flex-col h-full reveal-on-scroll">
+<div class="flex items-center gap-4 mb-8">
+<img alt="Giovanni Samaniego" class="w-14 h-14 rounded-full object-cover border-2 border-slate-100" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZFUL8o9D5dxUzgP0KtL-QC2EOrZ751itFCNtLo-hgutTnsgfus13_5Ds8sTg2_mh7TT1z56GIYFulq3LGX7lcfJhAAtLkiYm-a_3tcRDPo2WXAVAeO1Ynty4x9a0JKlCy2QdVw3ZWmZmvkaiO8jBfJorF0ooGrXbHGpKJe0iPRmOnRBoNAm1N2E3WF59F0h35kp1rt_p6nOqcPUjZItncTkWgPXt3zQmSJFBYZP5ZbhHjDksnSCzzOwBZaG7WyKRW_O8rsi30MmRG"/>
+<div>
+<h4 class="font-bold text-lg leading-tight">Giovanni Samaniego</h4>
+<p class="text-sm text-slate-500">Fundador Tech</p>
+</div>
+</div>
+<div class="mt-auto">
+<div class="bg-slate-50 p-6 rounded-xl border border-slate-100">
+<span class="text-xs uppercase font-black text-slate-400 tracking-widest block mb-1">Retorno Total</span>
+<div class="flex items-baseline gap-1">
+<span class="text-3xl font-black text-primary">$320k</span>
+<span class="text-primary font-bold">+</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Client Card 2 -->
+<div class="stat-card p-8 rounded-2xl flex flex-col h-full reveal-on-scroll" style="animation-delay: 100ms;">
+<div class="flex items-center gap-4 mb-8">
+<img alt="Karo Ochoa" class="w-14 h-14 rounded-full object-cover border-2 border-slate-100" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2BxVPG-kI_Pc6kRiPtSBJiUyKnH6FHzkLOSld4c-cDqMNaIXIlj4o0A7ZyYLGbhpqd0t4-YxrWxQDsA3Bkjep3wVYRdRQg5TRz18_DDQegKZjXjaQZy6BuHl5NZYUBLuyum9NRatjjVs3MnWbHlh9Z-vJF0vzzJTfd8XZSu1wfZBJg_TDgKRbC0XQUr0SyHevIRP24JpCGHP7Cdrs7MvRb2VfX2cMgSGFFwadDXXtgh0orcufsUZWBq3oU5TzZrcIWGdX4zDmtpNh"/>
+<div>
+<h4 class="font-bold text-lg leading-tight">Karo Ochoa</h4>
+<p class="text-sm text-slate-500">CEO Consulting</p>
+</div>
+</div>
+<div class="mt-auto">
+<div class="bg-slate-50 p-6 rounded-xl border border-slate-100">
+<span class="text-xs uppercase font-black text-slate-400 tracking-widest block mb-1">Retorno Total</span>
+<div class="flex items-baseline gap-1">
+<span class="text-3xl font-black text-primary">$185k</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Client Card 3 -->
+<div class="stat-card p-8 rounded-2xl flex flex-col h-full reveal-on-scroll" style="animation-delay: 200ms;">
+<div class="flex items-center gap-4 mb-8">
+<img alt="Andres R." class="w-14 h-14 rounded-full object-cover border-2 border-slate-100" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9pcVmDQjOwCNEOIXTs1CQAk_22S-iDne7Ola79D-HgNIYCtCwbLNs3z-aoi5E9wcdPKwaiKfO7Tdbbg32Y6eWlP6pwnm4ftKJL58rksA-rjofoXXMJuEq2wA-5r-cIXtlvINvXq0HP1fXevkvBQRgvnl7XPWObOa8JdBFJPEBrq96FlWq5xl0u39nZ5Kz84MjyrtX5mXr-QYKWRVXdrPECH_rv72UGj64e7ClTJctD5webp7H6V2XFD47Ct08TNPMydoxNNgNsdCu"/>
+<div>
+<h4 class="font-bold text-lg leading-tight">Andres R.</h4>
+<p class="text-sm text-slate-500">B2B SaaS</p>
+</div>
+</div>
+<div class="mt-auto">
+<div class="bg-slate-50 p-6 rounded-xl border border-slate-100">
+<span class="text-xs uppercase font-black text-slate-400 tracking-widest block mb-1">Retorno Total</span>
+<div class="flex items-baseline gap-1">
+<span class="text-3xl font-black text-primary">$210k</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Client Card 4 -->
+<div class="stat-card p-8 rounded-2xl flex flex-col h-full reveal-on-scroll" style="animation-delay: 300ms;">
+<div class="flex items-center gap-4 mb-8">
+<img alt="Marta S." class="w-14 h-14 rounded-full object-cover border-2 border-slate-100" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNgfrMBTymgrAGOeIbklksiBsTljmCf50Z8pPb3tYidJdZb-yG7rDpQVin9C80yS_mgls57RzYuC0-I06tA9Go2f_R3NPSipYnwHeNYcwtLZasrQxKknHe8X1XaoEduqo8jTtxX5qnNgnn094hghoTpTyLzOJ8U30GQLygh50MuTHRn46SgDQC-ZvmqT84MCJioQhCmDJQfF4G903baq9CMa1f_Xh1BeG-clQzCmVttThVSV2MGhGBhlkD1Y7svZudNOyHxWuPklrc"/>
+<div>
+<h4 class="font-bold text-lg leading-tight">Marta S.</h4>
+<p class="text-sm text-slate-500">Logistics CEO</p>
+</div>
+</div>
+<div class="mt-auto">
+<div class="bg-slate-50 p-6 rounded-xl border border-slate-100">
+<span class="text-xs uppercase font-black text-slate-400 tracking-widest block mb-1">Retorno Total</span>
+<div class="flex items-baseline gap-1">
+<span class="text-3xl font-black text-primary">$140k</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-20 flex justify-center">
+<button class="btn-primary text-white font-bold py-5 px-12 rounded-lg text-lg">
+                    Quiero ver si mi negocio está listo para estos números
+                </button>
+</div>
+</div>
+</section>
+<!-- BLOQUE 5: La Experiencia (Negro) -->
+<section class="zebra-section-black py-32 px-6 relative overflow-hidden">
+<div class="absolute inset-0 tech-mesh opacity-30"></div>
+<div class="max-w-6xl mx-auto relative z-10">
+<div class="text-center mb-24">
+<p class="text-primary font-bold tracking-widest uppercase text-sm mb-4">La Experiencia</p>
+<h2 class="text-4xl md:text-6xl font-black tracking-tight">Tu camino a la escala.</h2>
+</div>
+<div class="grid lg:grid-cols-2 gap-20 items-center">
+<div class="space-y-24 relative">
+<!-- Central Line -->
+<div class="absolute left-6 md:left-6 top-0 bottom-0 w-px bg-slate-800"></div>
+<!-- Step 1 -->
+<div class="relative flex items-center">
+<div class="absolute left-0 w-12 h-12 bg-primary rounded-full flex items-center justify-center font-black text-xl z-10 shadow-[0_0_30px_rgba(255,102,0,0.5)]">1</div>
+<div class="pl-20">
+<h3 class="text-3xl font-black mb-4">1. Diagnóstico</h3>
+<p class="text-slate-400 text-lg">Auditamos tus procesos actuales para identificar los cuellos de botella exactos en tu adquisición.</p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="relative flex items-center">
+<div class="absolute left-0 w-12 h-12 bg-primary rounded-full flex items-center justify-center font-black text-xl z-10 shadow-[0_0_30px_rgba(255,102,0,0.5)]">2</div>
+<div class="pl-20">
+<h3 class="text-3xl font-black mb-4">2. Sesión Estratégica</h3>
+<p class="text-slate-400 text-lg">Diseñamos el mapa táctico del Protocolo Accelerate adaptado 100% a tu modelo de negocio.</p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="relative flex items-center">
+<div class="absolute left-0 w-12 h-12 bg-primary rounded-full flex items-center justify-center font-black text-xl z-10 shadow-[0_0_30px_rgba(255,102,0,0.5)]">3</div>
+<div class="pl-20">
+<h3 class="text-3xl font-black mb-4">3. Plan de Acción</h3>
+<p class="text-slate-400 text-lg">Implementación asistida de los sistemas de tráfico y conversión para empezar a recibir leads.</p>
+</div>
+</div>
+</div>
+<!-- Acompañamiento Image -->
+<div class="reveal-on-scroll">
+<div class="relative group">
+<div class="absolute -inset-2 bg-primary/20 blur-xl rounded-2xl opacity-0 group-hover:opacity-100 transition duration-500"></div>
+<img alt="Consultant Working with Client" class="rounded-2xl shadow-2xl relative grayscale hover:grayscale-0 transition-all duration-1000" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2_0JEGxxG_t7FNgy6ShYmMQGQRTCXzrvlqN6F440JmbL0Dxw8-MJIUaKXJ5hxrNown5sEVv0XXx6eMYo-DRsLXpDznyAcRmNFmtzexFZuc1QIgRDgWeTCyLZM1OLN7RS7ZdjLUlj6J7t4RxtQE75-15T00WfY6785TDhFDhJTZw9zem5NoJm2hIhJT4aJ9SNb4mIXsvA21jl_t8jPvkRS8Om5pyT3knn61R7-6wt8tsc40_X6E5BxSDdJOLTiXHmKkhHm2Yiu0V38"/>
+<div class="absolute -bottom-6 -left-6 glass-card p-6 rounded-xl border border-primary/20 reveal-on-scroll" style="transition-delay: 400ms;">
+<p class="text-primary font-black text-sm uppercase tracking-tighter">Soporte 24/7</p>
+<p class="text-white text-xs">Acceso directo a estrategas</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-32 flex justify-center">
+<button class="btn-primary text-white font-bold py-5 px-12 rounded-lg text-lg">
+                    Solicitar mi Diagnóstico y Agendar
+                </button>
+</div>
+</div>
+</section>
+<!-- BLOQUE 6: FAQ y Cierre (Blanco) -->
+<section class="zebra-section-white py-32 px-6">
+<div class="max-w-4xl mx-auto">
+<h2 class="text-4xl font-black tracking-tight mb-16 text-center">Preguntas Frecuentes</h2>
+<div class="space-y-6 mb-32">
+<details class="group border-b border-slate-200 pb-6">
+<summary class="flex justify-between items-center cursor-pointer list-none">
+<span class="text-xl font-bold">¿Cuánto tiempo tarda en verse resultados?</span>
+<span class="material-symbols-outlined text-primary group-open:rotate-45 transition-transform">add</span>
+</summary>
+<div class="mt-4 text-slate-600 text-lg leading-relaxed">
+                        Normalmente los primeros leads cualificados empiezan a entrar entre la semana 2 y 4 de implementación, una vez el ecosistema está técnicamente validado.
+                    </div>
+</details>
+<details class="group border-b border-slate-200 pb-6">
+<summary class="flex justify-between items-center cursor-pointer list-none">
+<span class="text-xl font-bold">¿Para qué tipo de negocios funciona?</span>
+<span class="material-symbols-outlined text-primary group-open:rotate-45 transition-transform">add</span>
+</summary>
+<div class="mt-4 text-slate-600 text-lg leading-relaxed">
+                        Está diseñado específicamente para modelos B2B, consultorías de alto ticket y empresas de servicios con facturaciones superiores a $15,000 USD mensuales.
+                    </div>
+</details>
+<details class="group border-b border-slate-200 pb-6">
+<summary class="flex justify-between items-center cursor-pointer list-none">
+<span class="text-xl font-bold">¿Necesito tener un equipo de ventas?</span>
+<span class="material-symbols-outlined text-primary group-open:rotate-45 transition-transform">add</span>
+</summary>
+<div class="mt-4 text-slate-600 text-lg leading-relaxed">
+                        No es estrictamente necesario al inicio, pero el sistema está diseñado para alimentar a un equipo comercial. Si no tienes uno, te ayudamos a definir el proceso de cierre.
+                    </div>
+</details>
+</div>
+<!-- CTA FINAL -->
+<div class="bg-neutral-dark rounded-[2rem] p-10 md:p-20 text-center text-white relative overflow-hidden">
+<div class="absolute inset-0 tech-mesh opacity-10"></div>
+<div class="relative z-10">
+<h3 class="text-4xl md:text-6xl font-black mb-8 leading-tight">¿Listo para dejar de <span class="text-primary italic">improvisar</span>?</h3>
+<p class="text-slate-400 mb-12 text-xl font-medium">Toma el control total de tu crecimiento con un sistema predecible y escalable.</p>
+<button class="w-full sm:w-auto btn-primary text-white font-black py-6 px-16 rounded-xl text-xl uppercase tracking-tighter">
+                        Agendar mi Auditoría Gratuita de 30 Minutos Ahora
+                    </button>
+<div class="mt-10 flex items-center justify-center gap-3">
+<div class="flex -space-x-3">
+<div class="w-10 h-10 rounded-full border-2 border-neutral-dark bg-slate-800 overflow-hidden">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkmHn33IG08B4YrII3l1GISEqRz-xcLRK8DWVzb8utEXB7hJP18ySZ4aYfruWqrzCLsLNG2_rR3m45Jl_G3ZRjN57NmUddTHXF9rWWU8WvZT8F5LF2B-BTJ_HIF0_HKZ9_IUZUBCRdTonoO1NDFmfXKRH60-u-Rjf1YV4dK8kZrYg4w0zqEEvyssVdGMxtZ_vKeb8ngFqt_FYKbBvY0KFtlFJErtDS-zuEwG6HScgCO2CQToeZRMRddaU2la9cfeA4F7tly7EDTjyd"/>
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-neutral-dark bg-slate-700 overflow-hidden">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzfd-Fh_fH74Mq6PCjiGghp3QHUciQ86rBfbgJfaWzV4fPwhN5TnnpCRasbypoJnh5-4vjT2B1UyEtWaxHrurKIR_cCWiWSB34yQTqCzfKdQdbgpCNe10m35Tf5LvC7KIm7O0wKMRsBJUU5Ueq8KxoT1FAxPwZKkxjsaI9SoPrVxWVIM6j4WKAJ8jI9ySV4NEqb2B8kCFsFqVYCWW3JZ3m5sO7Rak9CfDsmN0YXuCrwu3VIJE9U1h9p0y7mgpzirCeL_hvKwmQyzTX"/>
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-neutral-dark bg-slate-600 overflow-hidden">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB25PKsu6-h8rbYiPktxVhLEAL1HxL9GaaLUvtaUBk5nW38spciaVihaDLJIpFkYO8B5cz52W-AqicnLN1yCtJ28ze-2HIK-73HwyMMwW6ZZwYdzNB7tePe2KFK5ovZ0-khAvAyUSotkjSc99V8aygpprh1tdp20nX6WFyrobIF4RwSDRPh_-AqMbEYH1H2Xm3OdzcR3o34uGNNuTvkGc8dkaIOA9Rj8p3-PX8a_lwHUjh-_N4fRALwhVyDFZW_Z_i7bTV55hRcX-cC"/>
+</div>
+</div>
+<span class="text-slate-500 text-sm font-bold uppercase tracking-widest">Cupos limitados por mes</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<script>
+        // Reveal on scroll observer
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body></html>

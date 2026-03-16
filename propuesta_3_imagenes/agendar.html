@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendar Auditoría | Protocolo Accelerate</title>
+    
+    <!-- Premium Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&display=swap" rel="stylesheet">
+    
+    <!-- Icons (Lucide) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Lenis CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.css">
+
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Form view specific overrides to keep it centered on screen */
+        body { background-color: var(--bg-black); }
+        .form-page-wrapper {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 4rem 0;
+            position: relative;
+            z-index: 2;
+        }
+        .form-page-wrapper .container { width: 100%; max-width: 900px; }
+        .back-link {
+            position: absolute;
+            top: 2rem;
+            left: 2rem;
+            color: var(--text-gray);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.9rem;
+            transition: color 0.3s ease;
+        }
+        .back-link:hover { color: var(--text-white); }
+    </style>
+</head>
+<body class="loading">
+    
+    <div class="loader">
+        <div class="loader-text clip-text">
+            <span>A</span><span>G</span><span>E</span><span>N</span><span>D</span><span>A</span><span>R</span>
+        </div>
+        <div class="loader-progress"></div>
+    </div>
+
+    <!-- WebGL/Noise Canvas background -->
+    <div class="noise-bg"></div>
+    <div class="glow-wrap"><div class="glow-bg glow-1"></div></div>
+    <div class="glow-wrap"><div class="glow-bg glow-2"></div></div>
+
+    <main id="smooth-wrapper">
+        <div id="smooth-content">
+            <div class="form-page-wrapper">
+                <a href="index.html" class="back-link"><i data-lucide="arrow-left" width="16"></i> Volver a la página principal</a>
+                
+                <div class="container">
+                    <div class="form-wrapper glass-panel gsap-scale-up">
+                        <div class="form-header center">
+                            <h1 class="title highlight">EL FORMULARIO DE DIAGNÓSTICO "ACCELERATE"</h1>
+                            <p class="text-gray subtitle"><em>Por favor, responde con total honestidad. Evaluamos cada solicitud detalladamente para asegurarnos de que el Protocolo Accelerate es el ecosistema correcto para tu etapa de crecimiento.</em></p>
+                        </div>
+
+                        <form class="custom-form" id="accelerateForm" action="index.html" onsubmit="alert('Solicitud enviada a CRM.');">
+                            
+                            <!-- PASO 4 -->
+                            <div class="form-group slide-in">
+                                <label>¿Cuál es tu nombre completo y el de tu empresa?</label>
+                                <input type="text" class="input-modern" placeholder="Ej. Juan Pérez - Inmobiliaria Global" required>
+                            </div>
+                            
+                            <div class="form-group slide-in">
+                                <label>¿A qué correo electrónico te enviamos la confirmación de tu auditoría y el enlace de la sala?</label>
+                                <input type="email" class="input-modern" placeholder="tu@empresa.com" required>
+                            </div>
+
+                            <div class="form-group slide-in">
+                                <label>¿Cuál es tu número de WhatsApp directo?</label>
+                                <input type="tel" class="input-modern" placeholder="+57 300 123 4567" required>
+                                <span class="input-micro">*(Solo lo usaremos para enviarte un recordatorio 15 minutos antes de nuestra sesión. Cero spam).*</span>
+                            </div>
+
+                            <!-- PASO 1 -->
+                            <div class="form-group slide-in">
+                                <label>¿Cuál es el nivel de facturación mensual actual de tu negocio?</label>
+                                <div class="radio-grid">
+                                    <label class="radio-card">
+                                        <input type="radio" name="facturacion" value="bajo" required>
+                                        <span class="rc-label">Menos de $15,000 USD</span>
+                                    </label>
+                                    <label class="radio-card">
+                                        <input type="radio" name="facturacion" value="medio">
+                                        <span class="rc-label">$15,000 - $30,000 USD</span>
+                                    </label>
+                                    <label class="radio-card">
+                                        <input type="radio" name="facturacion" value="alto">
+                                        <span class="rc-label">$30,000 - $100,000 USD</span>
+                                    </label>
+                                    <label class="radio-card">
+                                        <input type="radio" name="facturacion" value="top">
+                                        <span class="rc-label">Más de $100,000 USD</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- PASO 2 -->
+                            <div class="form-group slide-in">
+                                <label>Actualmente, ¿cuál es el mayor cuello de botella que te impide escalar tus ventas?</label>
+                                <div class="radio-grid column">
+                                    <label class="radio-card">
+                                        <input type="radio" name="dolor" value="leads_malos" required>
+                                        <span class="rc-label">Gasto en publicidad, pero los leads son de mala calidad y no compran.</span>
+                                    </label>
+                                    <label class="radio-card">
+                                        <input type="radio" name="dolor" value="curiosos">
+                                        <span class="rc-label">Mi equipo comercial pierde tiempo persiguiendo curiosos.</span>
+                                    </label>
+                                    <label class="radio-card">
+                                        <input type="radio" name="dolor" value="boca_a_boca">
+                                        <span class="rc-label">Dependo del "boca a boca" o lanzamientos esporádicos; no tengo ingresos predecibles.</span>
+                                    </label>
+                                    <label class="radio-card">
+                                        <input type="radio" name="dolor" value="todologo">
+                                        <span class="rc-label">Soy el "todólogo": opero, vendo y hago el marketing. Necesito delegar y sistematizar.</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- PASO 3 -->
+                            <div class="form-group slide-in">
+                                <label>Para que el Protocolo Accelerate genere el ROI esperado, requerimos un mínimo de $3,000 USD/mes en pauta informada. ¿Cuentas con este capital?</label>
+                                <div class="radio-grid column">
+                                    <label class="radio-card">
+                                        <input type="radio" name="inversion" value="si_listo" required>
+                                        <span class="rc-label">Sí, tengo el presupuesto y estoy listo para escalar ahora mismo.</span>
+                                    </label>
+                                    <label class="radio-card">
+                                        <input type="radio" name="inversion" value="si_reasignar">
+                                        <span class="rc-label">Sí, podría reasignar presupuesto si veo un plan de acción sólido.</span>
+                                    </label>
+                                    <label class="radio-card">
+                                        <input type="radio" name="inversion" value="no_menor">
+                                        <span class="rc-label">No, mi presupuesto es menor en este momento.</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="center btn-margin">
+                                <button type="submit" class="btn-primary-large btn-giant" data-magnetic>
+                                    <span class="btn-text">Agendar mi Auditoría Gratuita Ahora</span>
+                                    <div class="btn-fill"></div>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Estricto -->
+            <footer class="real-footer strict">
+                <div class="container center">
+                    <p class="text-gray">© 2026 Accelerate. Todos los derechos reservados.</p>
+                    <a href="#" class="legal-link">Avisos Legales y Privacidad</a>
+                </div>
+            </footer>
+        </div>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script src="main.js"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+</body>
+</html>

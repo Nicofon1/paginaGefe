@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page Accelerate - Versiones</title>
+    <!-- Incluyendo Inter como fuente base desde Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Estilos base inspirados en design_spec.md para ser coherentes con la vibra del proyecto */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', system-ui, sans-serif;
+            background-color: #0a0a0a;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            flex-direction: column;
+        }
+
+        .container {
+            text-align: center;
+            max-width: 600px;
+            padding: 2rem;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.02em;
+        }
+
+        p {
+            color: #a3a3a3;
+            font-size: 1.125rem;
+            margin-bottom: 3rem;
+            line-height: 1.6;
+        }
+
+        .btn-group {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #141414;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 1.25rem 2rem;
+            border-radius: 0.5rem;
+            font-weight: 600;
+            font-size: 1.125rem;
+            border: 1px solid #262626;
+            transition: all 150ms ease-out;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            border-color: rgba(255, 90, 31, 0.5);
+            background-color: #1a1a1a;
+            transform: scale(1.02);
+            color: #ff5a1f;
+        }
+
+        .btn span {
+            display: block;
+            color: #a3a3a3;
+            font-size: 0.875rem;
+            font-weight: 400;
+            margin-top: 0.25rem;
+            transition: color 150ms ease;
+        }
+        
+        .btn:hover span {
+             color: rgba(255, 255, 255, 0.7);
+        }
+
+        /* Etiqueta de versión activa */
+        .btn.active {
+            border-color: #ff5a1f;
+            box-shadow: 0 0 15px rgba(255, 90, 31, 0.15);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Proyecto Accelerate</h1>
+        <p>Directorio de propuestas de diseño y desarrollo para la Landing Page B2B High Ticket.</p>
+
+        <div class="btn-group">
+            <a href="propuesta_1/index.html" class="btn">
+                Propuesta 1 — Editorial Luxury
+                <span>Estética minimalista de alta gama, efecto cebra y tipografía editorial.</span>
+            </a>
+            <a href="propuesta_2/index.html" class="btn">
+                Propuesta 2 — Modern SaaS
+                <span>Dark mode inmersivo, acentos neon y micro-interacciones de alta tecnología.</span>
+            </a>
+            <a href="propuesta_3/index.html" class="btn">
+                Propuesta 3 — Growth System
+                <span>Enfoque en resultados, imágenes dinámicas y flujo de conversión optimizado.</span>
+            </a>
+        </div>
+    </div>
+</body>
+</html>
